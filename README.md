@@ -40,6 +40,6 @@ The `gym_management` database contains **14 tables**:
 
 ## Submitted By
 
-- **Name:** Your Name
-- **ID:** Your Student ID
-- **Course:** Database Management Systems (DBMS)
+- **Name: kyser Mahamod Tipu
+- **ID: 0222420005101139
+- **Course: Database Management Systems (DBMS)
